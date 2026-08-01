@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Point Cyber — Fast, Reliable and Affordable Digital Solutions</title>
+  <meta name="description" content="Point Cyber is your cyber café and digital services centre in Kenya — printing, scanning, eCitizen, HELB, KUCCPS, CV writing, graphic design and more." />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ============ LOADER ============ -->
+  <div id="loader" aria-hidden="true">
+    <div class="loader-bars">
+      <span></span><span></span><span></span><span></span>
+    </div>
+    <p class="loader-text">POINT CYBER</p>
+  </div>
+
+  <!-- ============ NAVIGATION ============ -->
+  <header class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#home" class="brand">
+        <span class="brand-bars" aria-hidden="true"><i></i><i></i><i></i></span>
+        POINT<span class="brand-accent">CYBER</span>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#home" class="nav-link active-link">Home</a>
+        <a href="#about" class="nav-link">About Us</a>
+        <a href="#services" class="nav-link">Our Services</a>
+        <a href="#pricing" class="nav-link">Pricing</a>
+        <a href="#gallery" class="nav-link">Gallery</a>
+        <a href="#contact" class="nav-link">Contact Us</a>
+      </nav>
+
+      <a href="https://wa.me/254746313972" class="nav-cta" target="_blank" rel="noopener">Chat on WhatsApp</a>
+
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false" aria-controls="navLinks">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ============ HERO ============ -->
+  <section id="home" class="hero">
+    <div class="hero-grid" aria-hidden="true"></div>
+    <div class="hero-signal" aria-hidden="true">
+      <div class="signal-bars">
+        <span style="--h:20%"></span>
+        <span style="--h:40%"></span>
+        <span style="--h:65%"></span>
+        <span style="--h:85%"></span>
+        <span style="--h:100%"></span>
+      </div>
+    </div>
+
+    <div class="hero-content">
+      <p class="eyebrow fade-up">Cyber Café &amp; Digital Services Centre</p>
+      <h1 class="fade-up" style="--d:0.08s">POINT <span class="text-accent">CYBER</span></h1>
+      <p class="hero-slogan fade-up" style="--d:0.16s">Fast, Reliable and Affordable Digital Solutions.</p>
+      <div class="hero-actions fade-up" style="--d:0.24s">
+        <a href="#services" class="btn btn-primary">View Services</a>
+        <a href="#contact" class="btn btn-outline">Contact Us</a>
+      </div>
+    </div>
+
+    <a href="#about" class="scroll-cue" aria-label="Scroll to About section">
+      <span></span>
+    </a>
+  </section>
+
+  <!-- ============ ABOUT ============ -->
+  <section id="about" class="section about">
+    <div class="container about-grid">
+      <div class="about-text">
+        <p class="section-label">01 — Who We Are</p>
+        <h2>Your neighbourhood <span class="text-accent">digital office</span>.</h2>
+        <p class="about-lead">
+          Point Cyber is a full-service cyber café built for the way Kenyans actually get things
+          done online — quickly, affordably, and without the runaround. Whether you need a document
+          printed in the next five minutes or a government application filed correctly the first time,
+          we're the desk that gets it sorted.
+        </p>
+        <p>
+          From printing, scanning and typing to eCitizen, HELB, KUCCPS and NHIF/SHA services, academic
+          research support, and graphic design — our team combines fast equipment with real know-how,
+          so you leave with the job actually done, not just started.
+        </p>
+
+        <div class="about-stats">
+          <div class="stat">
+            <span class="stat-num">27+</span>
+            <span class="stat-label">Services offered</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num">24/7</span>
+            <span class="stat-label">Always open</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num">100%</span>
+            <span class="stat-label">Locally run</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="about-visual">
+        <div class="about-card">
+          <div class="signal-bars small">
+            <span style="--h:30%"></span>
+            <span style="--h:55%"></span>
+            <span style="--h:75%"></span>
+            <span style="--h:100%"></span>
+          </div>
+          <p>Reliable internet &amp; equipment, every visit.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SERVICES ============ -->
+  <section id="services" class="section services">
+    <div class="container">
+      <p class="section-label center">02 — What We Do</p>
+      <h2 class="center">Our Services</h2>
+      <p class="section-sub center">
+        One stop for printing, government portals, design work and everything in between.
+      </p>
+
+      <div class="service-grid" id="serviceGrid">
+        <!-- Service cards are injected by script.js for easy future editing -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PRICING ============ -->
+  <section id="pricing" class="section pricing">
+    <div class="container">
+      <p class="section-label center">03 — Rates</p>
+      <h2 class="center">Simple, Honest Pricing</h2>
+      <p class="section-sub center">Printed straight off our own counter — no hidden charges.</p>
+
+      <div class="receipt">
+        <div class="receipt-head">
+          <span class="signal-bars tiny" aria-hidden="true"><span style="--h:40%"></span><span style="--h:70%"></span><span style="--h:100%"></span></span>
+          <p>POINT CYBER — PRICE LIST</p>
+        </div>
+        <ul class="receipt-list">
+          <li><span>Printing (Black &amp; White)</span><span class="dots"></span><span class="price">KSh 10</span></li>
+          <li><span>Colour Printing</span><span class="dots"></span><span class="price">KSh 30</span></li>
+          <li><span>Photocopy</span><span class="dots"></span><span class="price">KSh 5</span></li>
+          <li><span>Scanning</span><span class="dots"></span><span class="price">KSh 20</span></li>
+          <li><span>Typing</span><span class="dots"></span><span class="price">From KSh 100</span></li>
+          <li><span>Passport Photos</span><span class="dots"></span><span class="price">KSh 200</span></li>
+        </ul>
+        <div class="receipt-foot">
+          <p>Prices may vary for bulk orders &amp; specialised services. Ask our desk for a quote.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ GALLERY ============ -->
+  <section id="gallery" class="section gallery">
+    <div class="container">
+      <p class="section-label center">04 — Inside Point Cyber</p>
+      <h2 class="center">Gallery</h2>
+      <p class="section-sub center">A look at our space and work — replace these with your own photos anytime.</p>
+
+      <div class="gallery-grid" id="galleryGrid">
+        <!-- Placeholder images generated by script.js for easy replacement -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ OWNER PROFILE ============ -->
+  <section class="section owner">
+    <div class="container owner-inner">
+      <div class="owner-photo">
+        <img src="point-cyber-poster.jpg" alt="Point Cyber services poster" class="owner-poster" />
+      </div>
+      <div class="owner-text">
+        <p class="section-label">Business Owner</p>
+        <h2>Diberias Momanyi</h2>
+        <p class="owner-role">Owner, Point Cyber — Professional Cyber Services Provider</p>
+        <p>
+          Every print, scan and application that leaves this desk is checked before it goes out —
+          that's the standard the business is run on.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section id="contact" class="section contact">
+    <div class="container">
+      <p class="section-label center">05 — Get In Touch</p>
+      <h2 class="center">Contact Us</h2>
+      <p class="section-sub center">Drop by, call, or send us a message — we usually reply within the hour.</p>
+
+      <div class="contact-grid">
+        <div class="contact-cards">
+          <a href="https://wa.me/254746313972" target="_blank" rel="noopener" class="contact-card">
+            <span class="contact-icon">✆</span>
+            <span class="contact-card-title">Phone / WhatsApp</span>
+            <span class="contact-card-detail">0746 313 972</span>
+          </a>
+          <a href="mailto:diberias1@gmail.com" class="contact-card">
+            <span class="contact-icon">✉</span>
+            <span class="contact-card-title">Email</span>
+            <span class="contact-card-detail">diberias1@gmail.com</span>
+          </a>
+          <div class="contact-card">
+            <span class="contact-icon">⚑</span>
+            <span class="contact-card-title">Location</span>
+            <span class="contact-card-detail">Sogomo, near University of Eldoret</span>
+          </div>
+          <div class="contact-card">
+            <span class="contact-icon">◷</span>
+            <span class="contact-card-title">Business Hours</span>
+            <span class="contact-card-detail">Open 24 Hours, Every Day</span>
+          </div>
+        </div>
+
+        <form id="contactForm" class="contact-form" novalidate>
+          <div class="form-row">
+            <label for="fullName">Full Name</label>
+            <input type="text" id="fullName" name="fullName" placeholder="e.g. Jane Wanjiku" autocomplete="name" />
+            <span class="field-error" id="err-fullName"></span>
+          </div>
+
+          <div class="form-row">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="you@example.com" autocomplete="email" />
+            <span class="field-error" id="err-email"></span>
+          </div>
+
+          <div class="form-row">
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" name="phone" placeholder="07XX XXX XXX" autocomplete="tel" />
+            <span class="field-error" id="err-phone"></span>
+          </div>
+
+          <div class="form-row">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="4" placeholder="Tell us what you need..."></textarea>
+            <span class="field-error" id="err-message"></span>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+          <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <p class="brand footer-brand-name">
+          <span class="brand-bars" aria-hidden="true"><i></i><i></i><i></i></span>
+          POINT<span class="brand-accent">CYBER</span>
+        </p>
+        <p>Fast, Reliable and Affordable Digital Solutions.</p>
+        <div class="social-icons">
+          <a href="#" aria-label="Facebook" class="social-icon">f</a>
+          <a href="https://wa.me/254746313972" target="_blank" rel="noopener" aria-label="WhatsApp" class="social-icon">w</a>
+          <a href="#" aria-label="Instagram" class="social-icon">ig</a>
+          <a href="#" aria-label="X (Twitter)" class="social-icon">x</a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h3>Quick Links</h3>
+        <a href="#home">Home</a>
+        <a href="#about">About Us</a>
+        <a href="#services">Our Services</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact Us</a>
+      </div>
+
+      <div class="footer-col">
+        <h3>Services</h3>
+        <a href="#services">Printing &amp; Photocopying</a>
+        <a href="#services">eCitizen &amp; Government Portals</a>
+        <a href="#services">Graphic &amp; Logo Design</a>
+        <a href="#services">Academic &amp; SPSS Support</a>
+      </div>
+
+      <div class="footer-col">
+        <h3>Contact Information</h3>
+        <a href="https://wa.me/254746313972" target="_blank" rel="noopener">0746 313 972</a>
+        <a href="mailto:diberias1@gmail.com">diberias1@gmail.com</a>
+        <span>Sogomo, near University of Eldoret</span>
+        <span>Open 24 Hours, Every Day</span>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2026 POINT CYBER. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <!-- ============ FLOATING BUTTONS ============ -->
+  <a href="https://wa.me/254746313972" target="_blank" rel="noopener" class="whatsapp-float" aria-label="Chat with us on WhatsApp">
+    <span class="whatsapp-icon">☎</span>
+  </a>
+
+  <button id="backToTop" class="back-to-top" aria-label="Back to top">↑</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
